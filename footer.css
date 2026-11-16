@@ -1,0 +1,24 @@
+.footer .address {
+    color: #6d6969;
+    font-size: 1.15rem;
+    line-height: 1.7;
+    margin-bottom: 10px;
+}
+
+.footer .phone {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    color: #6d6969;
+    font-size: 1.2rem;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.footer .phone i {
+    color: greenyellow;
+}
+
+.footer .phone:hover {
+    color: greenyellow;
+}

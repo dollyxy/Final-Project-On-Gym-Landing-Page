@@ -78,6 +78,7 @@ header {
     padding-top: 190px;
     font-family: "Inter", sans-serif;
     padding-bottom: 90px;
+    border-bottom: 1px solid grey;
 }
 #hero > p, .hero-coaches p{
     color: greenyellow;
@@ -97,9 +98,10 @@ header {
 .hero-text h2{
     font-size: 3rem;
 }
-.hero-text p{
+.hero-text > p {
     color: grey;
-    width: 485px;
+    width: 100%;
+    max-width: 485px;
     margin-bottom: 20px;
     line-height: 1.6;
 }
@@ -113,6 +115,35 @@ header {
     flex-direction: column;
     padding: 10px 10px 10px 30px;
 }
+.stats {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: flex-start;
+    gap: 24px;
+    width: 100%;
+    max-width: 550px;
+    padding: 24px 0 0;
+}
+
+.stat {
+    min-width: 0;
+}
+
+.stat h3 {
+    font-family: "Teko", sans-serif;
+    font-size: 2.5rem;
+    line-height: 1;
+    color: greenyellow;
+}
+
+.stat p {
+    font-family: "Inter", sans-serif;
+    font-size: 1rem;
+    padding-top: 10px;
+    margin-bottom: 0;
+    color: grey;
+}
+
 .hero-image,
 .hero-text{
     width: 50%;
@@ -125,16 +156,6 @@ header {
     object-fit: contain;
 }
 
-.hero-numbers {
-    display: flex;
-    gap: 0;
-    width: 100px;
-    
-}
-
-.location {
-    padding-right: 150px;
-}
 .hero-coaches{
     width: 100%;
     /* padding: 30px; */
@@ -185,85 +206,86 @@ header {
     font-size: bold;
 
 }
-    footer {
-      background-color: rgb(24, 24, 23);
-      border-top: 1px solid rgb(24, 24, 23);
-      padding: 60px 20px 30px 20px;
-    }
+.footer {
+    border: #2c2c2c;
+    background: black;
+    color: white;
+    font-family: "Inter", sans-serif;
+    padding: 80px 40px 0;
+}
+.footer-grid {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1.1fr 1fr 1fr 1fr;
+    gap: 50px;
+    padding-bottom: 80px;
+}
 
-    .footer-container {
-      max-width: 1200px;
-      margin: 0 auto;
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 40px;
-      margin-bottom: 50px;
-    }
+img {
+    width: 200px;
+    margin-bottom: 10px;
+}
+.footer-image > p {
+    color: grey;
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
 
-    .footer-col h4 {
-      /* font-family: var(--font-heading); */
-      font-size: 1.6rem;
-      text-transform: uppercase;
-      margin-bottom: 20px;
-      color: white;
-      letter-spacing: 1px;
-    }
+.socials {
+    display: flex;
+    gap: 10px;
+}
 
-    .footer-col p {
-      color: grey;
-      font-size: 0.9rem;
-      margin-bottom: 15px;
-    }
+.socials a{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    border: 1px solid #2c2c2c;
+    text-decoration: none;
+    background: #1a1a1a;
+    color: white;
+    transition: background 0.2s, color 0.2s, transform 0.2s;
+}
 
-    .footer-links {
-      list-style: none;
-    }
+.socials a:hover {
+    background: greenyellow;
+    color: black;
+    transform: translateY(-3px);
+}
+.footer-nav h4 {
+    font-family: "Teko", sans-serif;
+    letter-spacing: 1px;
+    font-size: 2rem;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+.footer-nav ul {
+    list-style: none;
+}
+.nav-links-info li {
+    margin-bottom: 20px;
+}
+.nav-links-info a {
+    color: #6d6969;
+    text-decoration: none;
+    font-size: 1.2rem;
+    transition: color 0.2s;
+}
+.nav-links-info a:hover {
+    color: greenyellow;
+}
+.hours li {
+    color: #6d6969;
+    font-size: 1.3rem;
+    margin-bottom: 30px;
+}
+.hours .staffed {
+    color: greenyellow;
+    font-size: 1.2rem;
+}
 
-    .footer-links li {
-      margin-bottom: 10px;
-    }
-
-    .footer-links label, .footer-links a {
-      color: white;
-      font-size: 0.9rem;
-      cursor: pointer;
-      transition: color 0.3s ease;
-    }
-
-    .footer-links label:hover, .footer-links a:hover {
-      color: greenyellow;
-    }
-
-    .social-icons {
-      display: flex;
-      gap: 12px;
-    }
-
-    .social-btn {
-      width: 40px;
-      height: 40px;
-      background-color: var(--bg-card);
-      border: 1px solid var(--border-color);
-      border-radius: 50%;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      color: var(--text-main);
-      transition: all 0.3s ease;
-    }
-
-    .social-btn:hover {
-      background-color: var(--primary-neon);
-      color: #000;
-      border-color: var(--primary-neon);
-    }
-
-    .footer-bottom {
-      max-width: 1200px;
-      margin: 0 auto;
-      padding-top: 30px;
-      border-top: 1px solid var(--border-color);
-      text-align: center;
-      color: var(--text-muted);
-      font-size: 0.85rem;
-    }

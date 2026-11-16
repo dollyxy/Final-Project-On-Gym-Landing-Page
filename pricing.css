@@ -82,6 +82,7 @@ section {
     justify-content: center;
     align-items: center;
     flex-direction: column;
+    border-bottom: 1px solid grey;
 
 }
 
@@ -92,6 +93,8 @@ section {
   font-size: 0.9rem;
   letter-spacing: 2px;
   font-family: "Inter", sans-serif;
+  padding-bottom: 10px;
+
 }
 .plans > h1 {
     color: white;
@@ -122,7 +125,7 @@ section {
 }
 
 .pricing-card {
-    position: relative;
+    /* position: relative; */
     display: flex;
     flex-direction: column;
     min-width: 0;
@@ -165,7 +168,7 @@ section {
     margin-top: 16px;
     color: greenyellow;
     font-family: "Inter", sans-serif;
-    font-size: 4rem;
+    font-size: 2rem;
     font-weight: 700;
 }
 
@@ -224,6 +227,89 @@ section {
     color: greenyellow;
 }
 
+.footer {
+    border: #2c2c2c;
+    background: black;
+    color: white;
+    font-family: "Inter", sans-serif;
+    padding: 80px 40px 0;
+}
+.footer-grid {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1.1fr 1fr 1fr 1fr;
+    gap: 50px;
+    padding-bottom: 80px;
+}
+
+img {
+    width: 200px;
+    margin-bottom: 10px;
+}
+.footer-image > p {
+    color: grey;
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.socials {
+    display: flex;
+    gap: 10px;
+}
+
+.socials a{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    border: 1px solid #2c2c2c;
+    text-decoration: none;
+    background: #1a1a1a;
+    color: white;
+    transition: background 0.2s, color 0.2s, transform 0.2s;
+}
+
+.socials a:hover {
+    background: greenyellow;
+    color: black;
+    transform: translateY(-3px);
+}
+.footer-nav h4 {
+    font-family: "Teko", sans-serif;
+    letter-spacing: 1px;
+    font-size: 2rem;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+.footer-nav ul {
+    list-style: none;
+}
+.nav-links-info li {
+    margin-bottom: 20px;
+}
+.nav-links-info a {
+    color: #6d6969;
+    text-decoration: none;
+    font-size: 1.2rem;
+    transition: color 0.2s;
+}
+.nav-links-info a:hover {
+    color: greenyellow;
+}
+.hours li {
+    color: #6d6969;
+    font-size: 1.3rem;
+    margin-bottom: 30px;
+}
+.hours .staffed {
+    color: greenyellow;
+    font-size: 1.2rem;
+}
+
 /* @media (max-width: 900px) {
     .pricing-info {
         grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -251,5 +337,60 @@ section {
 
     .pricing-card {
         padding: 28px;
+    }
+} */
+/* 
+@keyframes pricing-fade-up {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.plans > h4,
+.plans > h1,
+.plans > p {
+    animation: pricing-fade-up 600ms ease-out both;
+}
+
+.plans > h1 {
+    animation-delay: 100ms;
+}
+
+.plans > p {
+    animation-delay: 180ms;
+}
+
+.pricing-card {
+    animation: pricing-fade-up 650ms ease-out both;
+    transition: transform 250ms ease, border-color 250ms ease, box-shadow 250ms ease;
+}
+
+.pricing-card:nth-child(2) {
+    animation-delay: 120ms;
+}
+
+.pricing-card:nth-child(3) {
+    animation-delay: 240ms;
+}
+
+.pricing-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 14px 28px rgba(173, 255, 47, 0.14);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
     }
 } */
