@@ -640,3 +640,231 @@ img {
         transition-duration: 0.01ms !important;
     }
 } */
+
+@media (max-width: 850px) {
+    header {
+        display: grid;
+        grid-template-columns: 1fr auto;
+        gap: 8px 16px;
+        padding: 12px 20px;
+    }
+
+    .logo img {
+        width: 130px;
+        margin-bottom: 0;
+    }
+
+    .nav-links {
+        grid-column: 1 / -1;
+        grid-row: 2;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 0;
+    }
+
+    .nav-links a {
+        padding: 8px 10px;
+        font-size: 0.75rem;
+    }
+
+    header > .button {
+        grid-column: 2;
+        grid-row: 1;
+    }
+
+    header > .button a {
+        display: inline-block;
+        padding: 10px 14px;
+        font-size: 0.8rem;
+    }
+
+    .footer {
+        padding: 56px 24px 0;
+    }
+
+    .footer-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 36px 28px;
+        padding-bottom: 56px;
+    }
+
+    .footer-image,
+    .footer-nav {
+        min-width: 0;
+    }
+
+    .footer-image > p {
+        font-size: 1rem;
+    }
+
+    #fourCards,
+    .excercise {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .Why-Choose-Us h4,
+    .Why-Choose-Us p {
+        width: auto;
+    }
+
+    .testimonials > p {
+        width: 100%;
+        max-width: 850px;
+        padding: 0 20px;
+    }
+}
+
+@media (max-width: 700px) {
+    .hero {
+        padding-top: 150px;
+        min-height: 0;
+    }
+
+    .hero-content {
+        min-height: 0;
+        padding: 42px 20px 24px;
+    }
+
+    .hero-content h1 {
+        font-size: clamp(2rem, 9vw, 3rem);
+        line-height: 1.05;
+    }
+
+    .hero-content p {
+        max-width: 100%;
+        line-height: 1.6;
+    }
+
+    .hero-content p br,
+    .results p br {
+        display: none;
+    }
+
+    .buttons {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .days,
+    .programs {
+        padding-bottom: 0;
+    }
+
+    .days a,
+    .programs a {
+        display: block;
+        padding: 12px 14px;
+        text-align: center;
+    }
+
+    .stats {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 22px 12px;
+        padding: 24px 20px;
+    }
+
+    .stats-card {
+        font-size: 0.8rem;
+        text-align: center;
+    }
+
+    #container-results {
+        padding: 5rem 16px 0;
+    }
+
+    .results p:nth-of-type(2),
+    .results p:first-child,
+    .workout-header p {
+        width: 100%;
+        font-size: 0.9rem;
+    }
+
+    .results h1,
+    .workout-header h1 {
+        font-size: clamp(2rem, 9vw, 3rem);
+        text-align: center;
+    }
+
+    #fourCards,
+    .excercise {
+        grid-template-columns: 1fr;
+        padding: 16px 0;
+        gap: 16px;
+    }
+
+    .Why-Choose-Us {
+        padding: 24px;
+    }
+
+    .Why-Choose-Us h4,
+    .Why-Choose-Us p {
+        width: 100%;
+        margin-left: 0;
+    }
+
+    .testimonials {
+        padding: 32px 16px;
+        margin: 40px 0 24px;
+    }
+
+    .testimonials > p {
+        width: 100%;
+        font-size: 1.1rem;
+    }
+
+    .message {
+        height: auto;
+        padding: 36px 20px;
+        margin: 24px auto;
+    }
+
+    .message-info > h3 {
+        padding-bottom: 18px;
+        font-size: clamp(2.2rem, 10vw, 3.2rem);
+        line-height: 1;
+    }
+
+    .message-info > p {
+        font-size: 0.95rem;
+        letter-spacing: normal;
+    }
+
+    .message-button a {
+        font-size: 1rem;
+    }
+
+    .footer {
+        padding: 44px 20px 0;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 32px;
+        padding-bottom: 44px;
+    }
+
+    .footer-image img {
+        max-width: 100%;
+    }
+
+    .footer-nav h4 {
+        font-size: 1.8rem;
+        margin-bottom: 12px;
+    }
+
+    .nav-links-info li,
+    .hours li {
+        margin-bottom: 14px;
+    }
+
+    .hours li,
+    .hours .staffed {
+        font-size: 1rem;
+    }
+
+    .address,
+    .phone {
+        font-size: 1rem;
+    }
+}
