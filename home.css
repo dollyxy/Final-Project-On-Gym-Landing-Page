@@ -15,13 +15,14 @@ body {
 
 header {
     background-color: black;
+    width: 100%;
     padding: 20px;
     display: flex;
     cursor: pointer;
     cursor: pointer;
     align-items: center;
     justify-content: space-between;
-    border-bottom: 5px solid greenyellow;
+    border-bottom: 2px solid greenyellow;
     padding-bottom: 15px;
     font-family: "Inter", sans-serif;
     position: fixed;
@@ -65,7 +66,8 @@ header {
     display: block;
     padding: 10px 12px;
     color: grey;
-    font-size: 1.25rem;
+    font-size: 15.2px;
+    font-weight: bold;
     text-decoration: none;
     transition: 0.3s ease-in-out;
 }
@@ -84,6 +86,7 @@ header {
     color: black;
     background-color: greenyellow;
     font-size: 15px;
+    font-weight: bold;
     padding: 12px 20px;
     border-radius: 5px;
     border: 2px solid transparent;
@@ -91,10 +94,11 @@ header {
 
 .button a:hover {
     color: black;
-    background-color: greenyellow;
-    border: 2px solid green;
-    transition: 0.3s ease-in-out;
+    border: 1px solid green;
+    transform: translateY(-2px);
+    transition: all 0.3s ease;
 }
+
 
 span.info-text {
     color: greenyellow;

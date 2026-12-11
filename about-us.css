@@ -12,7 +12,7 @@ header {
     cursor: pointer;
     align-items: center;
     justify-content: space-between;
-    border-bottom: 5px solid greenyellow;
+    border-bottom: 2px solid greenyellow;
     padding-bottom: 15px;
     font-family: "Inter", sans-serif;
     position: fixed;
@@ -37,7 +37,8 @@ header {
     display: block;
     padding: 10px 12px;
     color: grey;
-    font-size: 1.25rem;
+    font-size: 15.2px;
+    font-weight: bold;
     text-decoration: none;
     transition: 0.3s ease-in-out;
 }
@@ -52,17 +53,18 @@ header {
 
 .button a{
     text-decoration: none;
-    color: grey;
+    color: black;
     font-size: 15px;
+    font-weight: bold;
     padding: 12px 20px;
     border-radius: 5px;
-    border: 2px solid transparent;
+    border: 2px solid greenyellow;
+    background-color: greenyellow;
 }
 
 .button a:hover{
-    /* background-color: rgb(46, 49, 42); */
-    color: greenyellow;
-    border: 2px solid greenyellow;
+    color: black;
+    border: 1px solid green;
     transition: 0.3s ease-in-out;
 
 }
